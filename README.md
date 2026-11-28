@@ -5,4 +5,5 @@ HOW TO MAKE A SPELL
 2: Extract the crop's elemental essence.
 3: Take it to the orb, to turn the essence into a spell scroll.
 4: Add the scroll to your spellbook.
-I don't know what's supposed to be in a README.
+I don't know what's supposed to be in a README. Here, have a link to the game on Itch:
+[https://grahamapedia-cell.itch.io/arcane-soil](url)
